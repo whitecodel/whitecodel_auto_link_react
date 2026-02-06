@@ -1,0 +1,42 @@
+{
+  "name": "whitecodel_auto_link_react",
+  "version": "1.0.0",
+  "description": "CLI to build and upload React Native / Expo APK and IPA to WhiteCodel App Share",
+  "main": "lib/index.js",
+  "bin": {
+    "whitecodel_auto_link_react": "bin/whitecodel_auto_link_react.js"
+  },
+  "scripts": {
+    "test": "node bin/whitecodel_auto_link_react.js --help",
+    "prepublishOnly": "npm run test"
+  },
+  "keywords": [
+    "whitecodel",
+    "app-share",
+    "react-native",
+    "expo",
+    "apk",
+    "ipa",
+    "upload",
+    "cli"
+  ],
+  "author": "Bhawani Shankar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/whitecodel/whitecodel_auto_link_react_native"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "form-data": "^4.0.0"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ]
+}
